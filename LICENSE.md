@@ -18,7 +18,7 @@ Please contact the Keework Framework project maintainers through https://github.
 
 Except for the additional conditions above, all other rights and restrictions follow the Apache License 2.0. For more detailed information, refer to the full Apache License 2.0.
 
-© 2026 Keework.
+© 2026 王昌琦.
 
 ---
 

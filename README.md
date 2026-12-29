@@ -1,10 +1,10 @@
 <div align="center">
 
-# Keework Framework
+# Keework Agent Runtime
 
 **让 AI Agent 真正能干活，又不会把项目搞乱。**
 
-开源的本地任务协调核心与执行器：任务分派、写入审批、幂等回执、工作区边界与中断恢复。
+Keework Framework 的开源本地任务协调核心与执行器：任务分派、写入审批、幂等回执、工作区边界与中断恢复。
 
 **最快验证**　`node examples/offline.js`　无需账号、模型密钥或 `npm install`
 
