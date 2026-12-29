@@ -2,6 +2,8 @@
 
 # Keework Agent Runtime
 
+> **状态：已淘汰**　这版目前是被淘汰的旧版核心，不再作为主线维护；如有需要，可自取。
+
 **让 AI Agent 真正能干活，又不会把项目搞乱。**
 
 Keework Framework 的开源本地任务协调核心与执行器：任务分派、写入审批、幂等回执、工作区边界与中断恢复。
@@ -31,7 +33,7 @@ Keework Framework 把这些容易做错的部分，从桌面产品中抽出来�
 
 ## 当前阶段
 
-- 本仓库是 **Keework Framework 1.1.0** 的开源发布，包含任务协调核心与本地执行器两个入口。
+- 本仓库是 **Keework Agent Runtime 1.1.0**，属于 Keework Framework 的旧版核心；目前已被淘汰，不再作为主线维护，保留供参考与自取。包含任务协调核心与本地执行器两个入口。
 - 两个入口可分别运行。JavaScript 示例不调用外部模型；Go 核心的可选终端与本地 CLI 适配器在运行对应功能前须自行配置并遵守相关组件的许可。
 - 桌面与移动 UI、设计素材、云端账号与计费、模型网关、私有配置、真实会话、发布部署工具和安装包均不随仓库提供。
 - **本仓库不适合直接作为公开服务部署。** 标准输入协议面向本机父进程通信；请使用专门的临时目录测试，避免把协议暴露到网络。
@@ -191,7 +193,7 @@ async function summarize(workspace, state) {
 ## 仓库地图
 
 ```text
-keework-framework/
+Keework-Agent-Runtime/
 ├── desktop/core/                Go 单写入协调核心与回归用例
 ├── desktop/runtime/             JavaScript 本地执行器
 │   └── scheduling/              第三方调度片段，随附各自许可
@@ -220,8 +222,9 @@ keework-framework/
 
 ## 参与开发
 
-- **问题与建议**：可在 [Issues](https://github.com/orlando3535/keework-framework/issues) 提交缺陷、文档或使用问题。请勿包含密钥、会话内容、客户资料或其他敏感信息。
-- **Pull Request**：欢迎直接提交修正、测试与文档改进。开始较大改动前，建议先开 Issue 讨论范围。
+- **维护状态**：本版已被淘汰，不再作为主线维护；仓库保留供参考与自取。
+- **问题与建议**：可在 [Issues](https://github.com/orlando3535/Keework-Agent-Runtime/issues) 提交缺陷、文档或使用问题。请勿包含密钥、会话内容、客户资料或其他敏感信息。
+- **Pull Request**：仍可提交修正、测试与文档改进；本版不再作为主线维护，不保证合并或跟进。
 - **贡献许可**：提交贡献即表示你同意贡献代码按项目维护者的开源许可分发，并可用于商业用途，包括 Keework 的商业服务；详见 [LICENSE.md](LICENSE.md) 第 2 条。
 - **商业授权**：如涉及多租户 SaaS 服务，或 Keework LOGO、版权信息的例外使用，请联系维护者。
 
@@ -235,8 +238,8 @@ Keework Framework 依据 **[Keework Open Source License](./LICENSE.md)** 授权�
 - **贡献者条款**：提交贡献即表示同意贡献代码可按维护者调整的开源许可分发，并可用于商业用途，包括 Keework 的商业服务；
 - **第三方材料**：按各自许可处理，见[第三方声明](THIRD_PARTY.md)。
 
-除上述附加条件外，其余权利与限制遵循 Apache License 2.0。商业授权请联系维护者：[orlando3535/keework-framework](https://github.com/orlando3535/keework-framework)。
+除上述附加条件外，其余权利与限制遵循 Apache License 2.0。商业授权请联系维护者：[orlando3535/Keework-Agent-Runtime](https://github.com/orlando3535/Keework-Agent-Runtime)。
 
 ---
 
-**Powered by Keework Framework** · 官方仓库：[orlando3535/keework-framework](https://github.com/orlando3535/keework-framework)
+**Powered by Keework Framework** · 官方仓库：[orlando3535/Keework-Agent-Runtime](https://github.com/orlando3535/Keework-Agent-Runtime)

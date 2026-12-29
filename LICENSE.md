@@ -8,7 +8,7 @@ Keework Framework is licensed under the Apache License 2.0, with the following a
 
    b. LOGO and copyright information: When using Keework Framework, you may not remove or modify the Keework LOGO or copyright information displayed in the Keework console.
 
-Please contact the Keework Framework project maintainers through https://github.com/orlando3535/keework-framework for licensing matters.
+Please contact the Keework Framework project maintainers through https://github.com/orlando3535/Keework-Agent-Runtime for licensing matters.
 
 2. As a contributor, you agree that your contributed code:
 
