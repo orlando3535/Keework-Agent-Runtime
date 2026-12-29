@@ -2,9 +2,11 @@
 
 # Keework Framework
 
-**让 Agent 的每一步，都有边界、有审批、有回执。**
+**让 AI Agent 真正能干活，又不会把项目搞乱。**
 
-Keework 的任务协调核心与本地任务执行器。开源，可在隔离目录中离线验证。
+开源的本地任务协调核心与执行器：任务分派、写入审批、幂等回执、工作区边界与中断恢复。
+
+**最快验证**　`node examples/offline.js`　无需账号、模型密钥或 `npm install`
 
 [![License](./docs/images/badges/license.svg)](./LICENSE.md)
 ![Node.js](./docs/images/badges/node.svg)
