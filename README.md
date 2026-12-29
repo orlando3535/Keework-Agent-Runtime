@@ -4,13 +4,13 @@
 
 **让 Agent 的每一步，都有边界、有审批、有回执。**
 
-Keework 的任务协调核心与本地任务执行器。源码公开，可在隔离目录中离线验证。
+Keework 的任务协调核心与本地任务执行器。开源，可在隔离目录中离线验证。
 
 [![License](./docs/images/badges/license.svg)](./LICENSE.md)
 ![Node.js](./docs/images/badges/node.svg)
 ![Go](./docs/images/badges/go.svg)
 
-**目录** · [它解决什么问题](#它解决什么问题) · [当前阶段](#当前阶段) · [包含什么，不包含什么](#包含什么不包含什么) · [核心能力](#核心能力) · [一分钟理解](#一分钟理解) · [先验真](#先验真) · [快速开始](#快速开始) · [最小接入](#最小接入) · [仓库地图](#仓库地图) · [相关文档](#相关文档) · [参与与授权](#参与与授权) · [许可证](#许可证)
+**目录** · [它解决什么问题](#它解决什么问题) · [当前阶段](#当前阶段) · [包含什么，不包含什么](#包含什么不包含什么) · [核心能力](#核心能力) · [一分钟理解](#一分钟理解) · [先验真](#先验真) · [快速开始](#快速开始) · [最小接入](#最小接入) · [仓库地图](#仓库地图) · [相关文档](#相关文档) · [参与开发](#参与开发) · [许可证](#许可证)
 
 </div>
 
@@ -29,12 +29,12 @@ Keework Framework 把这些容易做错的部分，从桌面产品中抽出来�
 
 ## 当前阶段
 
-- 本仓库是 **Keework Framework 1.0.0** 的源码快照，包含任务协调核心与本地执行器两个入口。
-- 两个入口可分别运行。JavaScript 示例不调用外部模型；Go 核心的可选终端与本地 CLI 适配器在运行对应功能前须自行配置及授权。
+- 本仓库是 **Keework Framework 1.1.0** 的开源发布，包含任务协调核心与本地执行器两个入口。
+- 两个入口可分别运行。JavaScript 示例不调用外部模型；Go 核心的可选终端与本地 CLI 适配器在运行对应功能前须自行配置并遵守相关组件的许可。
 - 桌面与移动 UI、设计素材、云端账号与计费、模型网关、私有配置、真实会话、发布部署工具和安装包均不随仓库提供。
 - **本仓库不适合直接作为公开服务部署。** 标准输入协议面向本机父进程通信；请使用专门的临时目录测试，避免把协议暴露到网络。
 
-> **许可说明**　本仓库源码可见，但不是 OSI 开源许可证。个人非商业学习、研究与组织内部非生产性评估可以直接进行；商用、二次开发、AI 辅助再开发、生产和分发须事先取得书面授权。详见[许可证](#许可证)。
+> **许可说明**　本仓库依据 [Keework Open Source License](./LICENSE.md) 授权：以 Apache License 2.0 为基础，附加多租户 SaaS 与标识保留条件。完整条款见[许可证](#许可证)。
 
 ## 包含什么，不包含什么
 
@@ -118,7 +118,7 @@ node verify.cjs /path/to/clean-copy
 
 对当前可信检出执行 `node verify.cjs` 可检查原始签名与文件清单。除仓库根目录的 Git 元数据外，增删文件、改动内容或替换公钥都会令核验失败。请把编译结果与测试数据放在源码目录之外。
 
-清单与来源编号只用于离线核对，不报告使用者或设备信息。验证通过仅说明文件与此签名版本相符，不能证明持有商业授权，也不能判断其他作品的来源。
+清单与来源编号只用于离线核对，不报告使用者或设备信息。验证通过仅说明文件与此签名版本相符，不能判断其他作品的来源。
 
 ## 快速开始
 
@@ -200,8 +200,7 @@ keework-framework/
 ├── KEEWORK.json / .sig / .pub   签名清单与公钥
 ├── provenance.json              版本与来源标识
 ├── verify.cjs                   只读校验器
-├── LICENSE.md                   许可全文
-├── AUTHORIZATION.md             二次开发与商业授权流程
+├── LICENSE.md                   Keework Open Source License
 └── THIRD_PARTY.md               第三方代码与许可
 ```
 
@@ -210,27 +209,31 @@ keework-framework/
 | 文档 | 内容 |
 | --- | --- |
 | [docs/runtime.md](docs/runtime.md) | 本地任务运行时：接入、调用回执、工具、分工与数据边界 |
-| [LICENSE.md](LICENSE.md) | 源码查阅与有条件使用许可全文 |
-| [AUTHORIZATION.md](AUTHORIZATION.md) | 二次开发、AI 辅助再开发与商业授权流程 |
+| [LICENSE.md](LICENSE.md) | Keework Open Source License：Apache 2.0 与附加条件 |
+| [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) | 基础许可全文 |
 | [THIRD_PARTY.md](THIRD_PARTY.md) | 第三方代码、来源与许可 |
 | [KEEWORK.json](KEEWORK.json) | 受签名保护的文件清单与 SHA-256 |
 | [provenance.json](provenance.json) | 产品、版本、许可与来源编号 |
 | [keeworkai.com](https://keeworkai.com/) | 完整 Keework 产品与下载 |
 
-## 参与与授权
+## 参与开发
 
-- **问题报告**：可在 [Issues](https://github.com/orlando3535/keework-framework/issues) 提交缺陷、文档或使用问题。请勿包含密钥、会话内容、客户资料或其他敏感信息。
-- **使用范围**：个人非商业学习、研究与组织内部非生产性评估可直接按许可使用；超范围前请先完成[授权流程](AUTHORIZATION.md)。
-- **二次开发与 AI 辅助再开发**：包括翻译、移植、抽取模块、制作衍生版本、替换品牌、训练或微调等，均须事先取得书面授权，即使由承包商、自动化服务或 AI 完成。
-- **修改与分发**：另获许可的修改版本须保留来源声明、原版版本号和官方仓库地址，并另行标明修改人、修改日期与范围。
+- **问题与建议**：可在 [Issues](https://github.com/orlando3535/keework-framework/issues) 提交缺陷、文档或使用问题。请勿包含密钥、会话内容、客户资料或其他敏感信息。
+- **Pull Request**：欢迎直接提交修正、测试与文档改进。开始较大改动前，建议先开 Issue 讨论范围。
+- **贡献许可**：提交贡献即表示你同意贡献代码按项目维护者的开源许可分发，并可用于商业用途，包括 Keework 的商业服务；详见 [LICENSE.md](LICENSE.md) 第 2 条。
+- **商业授权**：如涉及多租户 SaaS 服务，或 Keework LOGO、版权信息的例外使用，请联系维护者。
 
 ## 许可证
 
-Keework Framework 采用 **[Keework Framework 源码查阅与有条件使用许可 1.0](./LICENSE.md)**：源码可见，保留所有未明确授予的权利，**不属于 OSI 开源许可**。
+Keework Framework 依据 **[Keework Open Source License](./LICENSE.md)** 授权：以 Apache License 2.0 为基础，附加以下条件：
 
-- **无须单独申请**：在保留许可、权利声明、第三方声明与全部出处标识的前提下，进行个人非商业学习、研究或组织内部非生产性评估；
-- **须事先书面授权**：商用、生产使用、二次开发、AI 辅助再开发、向第三方交付、分发、贴牌等；
+- **允许商业化**：可作为其他应用的后端服务，或作为企业应用开发平台交付；
+- **多租户 SaaS**：使用 Keework Framework 源码运营与 Keework 类似的多租户 SaaS 服务，须事先联系维护者取得商业授权；
+- **标识与版权**：使用 Keework Framework 时，不得移除或修改 Keework 控制台中的 Keework LOGO 或版权信息；
+- **贡献者条款**：提交贡献即表示同意贡献代码可按维护者调整的开源许可分发，并可用于商业用途，包括 Keework 的商业服务；
 - **第三方材料**：按各自许可处理，见[第三方声明](THIRD_PARTY.md)。
+
+除上述附加条件外，其余权利与限制遵循 Apache License 2.0。商业授权请联系维护者：[orlando3535/keework-framework](https://github.com/orlando3535/keework-framework)。
 
 ---
 

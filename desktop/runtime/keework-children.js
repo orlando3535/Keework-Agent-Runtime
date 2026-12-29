@@ -1,4 +1,4 @@
-// Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-0c58ea7c98dc63b8fbda5b0c
+// Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-17481e51ad3a7253443f4b8c
 
 'use strict';
 // Task ids belong to one Keework thread. The client only sees a read-only view

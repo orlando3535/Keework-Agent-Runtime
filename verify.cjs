@@ -1,4 +1,4 @@
-// Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-463bc6190fe5998d33323725
+// Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-0a7921dad1fc20ecb43868ac
 
 'use strict';
 
@@ -40,7 +40,7 @@ function verify(input) {
   if (!sig.equals(Buffer.from(decoded.toString('base64') + '\n')) || !crypto.verify(null, data, publicKey, decoded))
     throw Error('Invalid release signature');
   const manifest = JSON.parse(data.toString('utf8'));
-  if (manifest.spkiSha256 !== fp || manifest.product !== 'Keework Framework' || manifest.version !== '1.0.0')
+  if (manifest.spkiSha256 !== fp || manifest.product !== 'Keework Framework' || manifest.version !== '1.1.0')
     throw Error('Unexpected release');
   files.delete('KEEWORK.json');
   files.delete('KEEWORK.json.sig');

@@ -1,4 +1,4 @@
-# Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-a73f146e0ab8844c841f1e26
+# Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-dbf217938838eddf00628bff
 
 """Private SQLite adapter embedded in keework-core. One JSON request on stdin.
 The Go coordinator holds the per-account writer lock. No server, network or third-party packages.

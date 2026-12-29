@@ -1,4 +1,4 @@
-// Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-aa3876c970d31949b920d879
+// Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-66a981a1c204120249cf3a44
 
 //go:build linux || darwin
 

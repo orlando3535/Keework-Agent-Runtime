@@ -1,4 +1,4 @@
-// Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-78c3d1bf5dedc2e92257ec9c
+// Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-6f727d091c5462d30ad84d85
 
 package main
 

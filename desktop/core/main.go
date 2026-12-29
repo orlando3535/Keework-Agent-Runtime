@@ -1,4 +1,4 @@
-// Keework Framework 1.0.0 | LicenseRef-Keework-Framework-1.0 | KW-FW-6002bb119c595c1620cca002
+// Keework Framework 1.1.0 | LicenseRef-Keework-Open-Source-License | KW-FW-e50ca23738db2ee372dcbb45
 
 // keework-core is a single-writer coordinator. Only its parent has the stdio
 // transport. The parent runs private Keework turns. The session host owns PTYs.
