@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sig -text
+*.pem -text
+desktop/runtime/scheduling/* -text
